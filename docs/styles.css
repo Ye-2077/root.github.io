@@ -365,6 +365,7 @@ kbd {
 .site-footer p, .site-footer a { margin: 0; color: var(--moss); font-size: .89rem; }
 .site-footer p { margin-inline-end: auto; }
 .site-footer a { text-underline-offset: .19em; }
+.site-footer .site-disclaimer { flex-basis: 100%; line-height: 1.6; }
 
 .search-dialog {
   width: min(38rem, calc(100% - 2rem));
